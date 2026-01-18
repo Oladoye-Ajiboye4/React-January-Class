@@ -1,0 +1,37 @@
+2026-01-14 19:29:13.295 [warning] Creation of workbench contribution 'workbench.contrib.preferencesActions' took 31ms.
+2026-01-14 19:29:13.522 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 45ms.
+2026-01-14 19:29:13.615 [warning] Creation of workbench contribution 'workbench.contrib.configurationDefaultOverridesContribution' took 34ms.
+2026-01-14 19:29:15.371 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-01-14 19:29:16.506 [info] Started local extension host with pid 1933.
+2026-01-14 19:29:20.601 [error] [Postman.postman-for-vscode]: Failed to register tool 'selectEnvironment': Error: Tool "selectEnvironment" is already registered.
+2026-01-14 19:29:27.337 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: blade
+2026-01-14 19:29:27.339 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: latte
+2026-01-14 19:29:27.341 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: tpl
+2026-01-14 19:29:27.346 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: twig
+2026-01-14 19:29:27.349 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: vue-html
+2026-01-14 19:29:27.351 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: jinja-html
+2026-01-14 19:29:27.354 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: erb
+2026-01-14 19:29:27.358 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: HTML (Eex)
+2026-01-14 19:29:27.360 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: volt
+2026-01-14 19:29:27.363 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: nunjucks
+2026-01-14 19:29:27.365 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: sass
+2026-01-14 19:29:27.367 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: svelte
+2026-01-14 19:29:27.382 [error] [AnbuselvanRocky.bootstrap5-vscode]: Unknown language in `contributes.bootstrap5-vscode.language`. Provided value: njk
+2026-01-14 19:29:29.190 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-14 19:29:29.587 [info] Extension host (LocalProcess pid: 1933) is unresponsive.
+2026-01-14 19:29:30.000 [warning] Creation of workbench contribution 'terminal.chatAgentTools' took 111ms.
+2026-01-14 19:29:30.655 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-14 19:29:32.304 [info] Auto updating outdated extensions. ms-python.debugpy, ms-python.python, ms-python.vscode-pylance, ms-vscode.vscode-typescript-next
+2026-01-14 19:29:32.732 [error] Canceled: Canceled
+    at h1 (vscode-file://vscode-app/usr/share/code-insiders/resources/app/out/vs/workbench/workbench.desktop.main.js:7:1282)
+    at vscode-file://vscode-app/usr/share/code-insiders/resources/app/out/vs/workbench/workbench.desktop.main.js:3869:37265
+    at Array.forEach (<anonymous>)
+    at kMt.dispose (vscode-file://vscode-app/usr/share/code-insiders/resources/app/out/vs/workbench/workbench.desktop.main.js:3869:37205)
+    at bPe.dispose (vscode-file://vscode-app/usr/share/code-insiders/resources/app/out/vs/workbench/workbench.desktop.main.js:3869:48882)
+    at Fwn.dispose (vscode-file://vscode-app/usr/share/code-insiders/resources/app/out/vs/workbench/workbench.desktop.main.js:3876:7731)
+    at $wn.stopAllInReverse (vscode-file://vscode-app/usr/share/code-insiders/resources/app/out/vs/workbench/workbench.desktop.main.js:3876:7033)
+    at async tEt.tb (vscode-file://vscode-app/usr/share/code-insiders/resources/app/out/vs/workbench/workbench.desktop.main.js:3875:15950)
+2026-01-14 19:29:32.736 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-01-14 19:29:32.740 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-01-14 19:29:32.744 [warning] Failed to update in-progress status for chat session type 'copilot-cloud-agent': Canceled
+2026-01-14 19:29:33.538 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.chatEditingSession

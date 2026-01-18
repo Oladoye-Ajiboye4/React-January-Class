@@ -1,0 +1,14 @@
+2026-01-14 19:29:05.224 [error] SystemError [ERR_SYSTEM_ERROR]: A system error occurred: uv_interface_addresses returned Unknown system error 13 (Unknown system error 13)
+    at networkInterfaces (node:os:217:16)
+    at UE (file:///usr/share/code-insiders/resources/app/out/main.js:64:5119)
+    at VE (file:///usr/share/code-insiders/resources/app/out/main.js:64:5584)
+    at async file:///usr/share/code-insiders/resources/app/out/main.js:64:5501
+    at async qP (file:///usr/share/code-insiders/resources/app/out/main.js:88:104534)
+    at async HP (file:///usr/share/code-insiders/resources/app/out/main.js:88:104940)
+    at async Promise.all (index 0)
+    at async Tu.startup (file:///usr/share/code-insiders/resources/app/out/main.js:128:6781)
+    at async H9.a (file:///usr/share/code-insiders/resources/app/out/main.js:159:43208)
+2026-01-14 19:29:05.983 [info] update#setState idle
+2026-01-14 19:29:35.991 [info] update#setState checking for updates
+2026-01-14 19:29:36.333 [info] update#setState available for download
+2026-01-14 19:29:37.512 [info] Extension host with pid 1933 exited with code: 0, signal: unknown.

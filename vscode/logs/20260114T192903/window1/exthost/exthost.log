@@ -1,0 +1,17 @@
+2026-01-14 19:29:25.455 [info] Extension host with pid 1933 started
+2026-01-14 19:29:26.152 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-01-14 19:29:26.555 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-14 19:29:26.948 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatParticipant:github.copilot.editsAgent'
+2026-01-14 19:29:37.462 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-14 19:29:37.505 [error] ProxyResolver#resolveProxy undefined Canceled: Canceled
+	at Vl (file:///usr/share/code-insiders/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:7:1394)
+	at file:///usr/share/code-insiders/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:121472
+	at Array.forEach (<anonymous>)
+	at GS.dispose (file:///usr/share/code-insiders/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:121412)
+	at xX.terminate (file:///usr/share/code-insiders/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10208)
+	at tN.terminate (file:///usr/share/code-insiders/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+	at Fs (file:///usr/share/code-insiders/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:402:10411)
+	at MessagePortMain.<anonymous> (file:///usr/share/code-insiders/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:402:6949)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949) 
+2026-01-14 19:29:37.507 [info] Extension host with pid 1933 exiting with code 0
